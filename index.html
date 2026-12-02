@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UkrVoice — Українізатори та озвучення для ігор</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Ukr<span>Voice</span></a>
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Пошук ігор...">
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Рекламний банер у шапці (сюди потім вставляється код Adsterra / AdSense) -->
+    <div class="ad-slot" id="ad-top">
+      <span>Місце для рекламного банера (728x90)</span>
+    </div>
+
+    <div class="controls">
+      <h1>🎮 Українізатори та озвучення для ігор</h1>
+      <div class="filters">
+        <span class="filter-label">Тип локалізації:</span>
+        <button class="filter-btn active" data-filter="all">Всі</button>
+        <button class="filter-btn" data-filter="voice">Озвучення</button>
+        <button class="filter-btn" data-filter="manual">Ручний переклад</button>
+        <button class="filter-btn" data-filter="machine">Машинний переклад</button>
+      </div>
+    </div>
+
+    <!-- Сітка карток ігор -->
+    <div class="games-grid" id="gamesGrid"></div>
+  </main>
+
+  <!-- Модальне вікно гри (відкривається при кліку на картку) -->
+  <div class="modal" id="gameModal">
+    <div class="modal-content">
+      <span class="close-btn" id="closeModal">&times;</span>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 UkrVoice. Усі локалізації призначені для ліцензійних копій ігор.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

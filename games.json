@@ -1,0 +1,32 @@
+[
+  {
+    "id": "grain-rot",
+    "title": "Українізатор та озвучення для Grain Rot",
+    "cover": "https://placehold.co/400x600/1e293b/facc15?text=Grain+Rot",
+    "isNew": true,
+    "type": "voice",
+    "typeLabel": "Озвучення + Текст",
+    "updated": "02.12.2026",
+    "author": "Власна локалізація",
+    "editProgress": 100,
+    "translateProgress": 100,
+    "description": "Повний переклад тексту та українське озвучення для гри Grain Rot. Встановлення: розпакуйте архів у кореневу папку гри із заміною файлів.",
+    "downloadUrl": "https://drive.google.com/",
+    "donateUrl": "https://send.monobank.ua/"
+  },
+  {
+    "id": "permafrost",
+    "title": "Українізатор для Permafrost",
+    "cover": "https://placehold.co/400x600/1e293b/38bdf8?text=Permafrost",
+    "isNew": false,
+    "type": "manual",
+    "typeLabel": "Ручний переклад",
+    "updated": "28.11.2026",
+    "author": "Ручпер",
+    "editProgress": 85,
+    "translateProgress": 100,
+    "description": "Переклад інтерфейсу, квестів та субтитрів для виживання Permafrost. Працює на актуальній версії Steam.",
+    "downloadUrl": "https://drive.google.com/",
+    "donateUrl": "https://send.monobank.ua/"
+  }
+]
