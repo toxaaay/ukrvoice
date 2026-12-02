@@ -7,10 +7,11 @@
     "type": "voice",
     "typeLabel": "Озвучення + Текст",
     "updated": "02.12.2026",
-    "author": "Власна локалізація",
     "editProgress": 100,
     "translateProgress": 100,
-    "description": "Повний переклад тексту та українське озвучення для гри Grain Rot. Встановлення: розпакуйте архів у кореневу папку гри із заміною файлів.",
+    "youtubeId": "",
+    "description": "Повний переклад тексту та українське озвучення для гри Grain Rot.",
+    "installGuide": "1. Завантажте архів.\n2. Розпакуйте файли у кореневу папку гри із заміною.\n3. Запустіть гру та оберіть українську мову в налаштуваннях.",
     "downloadUrl": "https://drive.google.com/",
     "donateUrl": "https://send.monobank.ua/"
   },
@@ -22,10 +23,11 @@
     "type": "manual",
     "typeLabel": "Ручний переклад",
     "updated": "28.11.2026",
-    "author": "Ручпер",
     "editProgress": 85,
     "translateProgress": 100,
-    "description": "Переклад інтерфейсу, квестів та субтитрів для виживання Permafrost. Працює на актуальній версії Steam.",
+    "youtubeId": "",
+    "description": "Переклад інтерфейсу, квестів та субтитрів для Permafrost.",
+    "installGuide": "1. Розпакуйте архів у папку з локалізацією гри.\n2. Підтвердьте заміну файлів.",
     "downloadUrl": "https://drive.google.com/",
     "donateUrl": "https://send.monobank.ua/"
   }
